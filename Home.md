@@ -72,4 +72,5 @@ main 함수에 searchEmail 함수 추가
 완성 및 스크린 샷 올리기
 
 ### 2020-05-14
+조건부컴파일 Makefile 및 main.c 에 추가(debug)
 제출
